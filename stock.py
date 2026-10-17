@@ -10,12 +10,30 @@ import bcrypt
 import hashlib
 from io import BytesIO
 
-# ╔════════════════════════════════════════════════════════════════════════════╗
-# ║                 SISTEMA DE GESTIÓN - TIER 1 COMPLETO                      ║
-# ║  Inventario + Ventas + Usuarios + Reportes + Auditoría                    ║
-# ╚════════════════════════════════════════════════════════════════════════════╝
+"""
+SISTEMA DE GESTION DE INVENTARIO Y VENTAS (StockS)
 
-# --- 1. CONFIGURACIÓN INICIAL ---
+EXPLICACION PARA PERSONAS NO TECNICAS:
+Este archivo es el cerebro central del negocio. Funciona como una aplicacion
+web que cualquier empleado o gerente puede abrir en su navegador para llevar el
+control del dia a dia de la tienda o taller.
+
+Que hace este programa en terminos sencillos:
+1. Control de Mercancia: Guarda cada articulo con su foto, talla, color,
+   cantidad disponible y precio. Avisa si algo se esta agotando.
+2. Caja y Ventas: Permite que el vendedor seleccione productos, los meta en
+   un carrito virtual y cobre la venta.
+3. Impresion de Facturas: Genera automaticamente un documento PDF listo
+   para imprimir o enviar por WhatsApp al cliente.
+4. Niveles de Seguridad (Roles):
+   - Administrador: Puede ver ganancias, cambiar precios y crear usuarios.
+   - Gerente: Puede recibir pedidos de mercancia y revisar inventarios.
+   - Vendedor: Solo puede vender y consultar articulos disponibles.
+5. Memoria Segura: Las contraseñas estan encriptadas para que nadie pueda
+   leerlas, y los datos se guardan en un archivo seguro en la misma computadora.
+"""
+
+# Configuracion visual de la pantalla en el navegador
 st.set_page_config(page_title="Sistema de Gestión Pro", layout="wide")
 
 COLORES_PERMITIDOS = ["Blanco", "Negro", "Azul", "Amarillo", "Rojo", "Verde"]

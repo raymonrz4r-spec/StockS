@@ -10,12 +10,22 @@ import bcrypt
 import hashlib
 from io import BytesIO
 
-# ╔════════════════════════════════════════════════════════════════════════════╗
-# ║                 SISTEMA DE GESTIÓN - TIER 1 COMPLETO                      ║
-# ║  Inventario + Ventas + Usuarios + Reportes + Auditoría                    ║
-# ╚════════════════════════════════════════════════════════════════════════════╝
+"""
+CATALOGO Y TIENDA DIGITAL PARA CLIENTES Y VENDEDORES (cliente.py)
 
-# --- 1. CONFIGURACIÓN INICIAL ---
+EXPLICACION PARA PERSONAS NO TECNICAS:
+Este archivo es la cara visible de la tienda. Esta pensado para mostrarse
+en una pantalla o tablet donde el cliente o el vendedor en el mostrador
+pueden explorar la ropa y las tazas disponibles de forma comoda y visual.
+
+Que hace este archivo:
+1. Vitrina Digital: Muestra las fotos de los productos, sus tallas y colores.
+2. Filtros Faciles: Permite buscar articulos rapidamente por categoria.
+3. Carrito de Pedido: Permite que el cliente arme su lista de compra antes
+   de pasar por caja.
+"""
+
+# Configuracion visual de la pantalla
 st.set_page_config(page_title="Tienda", layout="wide")
 
 COLORES_PERMITIDOS = ["Blanco", "Negro", "Azul", "Amarillo", "Rojo", "Verde"]
