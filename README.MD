@@ -1,6 +1,6 @@
 <div align="center">
 
-# 📦 StockS — Enterprise Stock & POS Management System
+# StockS — Enterprise Stock & POS Management System
 
 **Sistema integral de gestión de inventarios, punto de venta (POS), roles de usuario (RBAC) y facturación automatizada en PDF.**
 
@@ -14,13 +14,13 @@
 
 ---
 
-## 🚀 Descripción del Proyecto
+## Descripción del Proyecto
 
-**StockS** es una solución robusta y ergonómica diseñada para talleres de personalización textil y comercios minoristas. Integra el ciclo completo de inventario: control de stock en tiempo real por variantes (talla, color, tipo), gestión transaccional de compras y ventas, catálogo visual con almacenamiento binario (BLOB) de imágenes, autenticación segura con roles y exportación automática de facturas y reportes ejecutivos en PDF.
+StockS es una solución robusta y ergonómica diseñada para talleres de personalización textil y comercios minoristas. Integra el ciclo completo de inventario: control de stock en tiempo real por variantes (talla, color, tipo), gestión transaccional de compras y ventas, catálogo visual con almacenamiento binario (BLOB) de imágenes, autenticación segura con roles y exportación automática de facturas y reportes ejecutivos en PDF.
 
 ---
 
-## ✨ Características Principales
+## Características Principales
 
 ### 1. Control de Inventario Multidimensional
 * **Variantes de Producto:** Seguimiento granular por prenda/artículo, color, talla y tipo de tela/material.
@@ -45,19 +45,19 @@
 
 ---
 
-## 🛠️ Stack Tecnológico
+## Stack Tecnológico
 
 * **Lenguaje:** Python 3.10+
 * **Frontend / UI:** [Streamlit](https://streamlit.io/)
 * **Base de Datos:** SQLite3 (con transacciones ACID)
-* **Seguridad:** `bcrypt`, `hashlib`
-* **Manipulación de Datos:** `pandas`
-* **Procesamiento de Imágenes:** `Pillow (PIL)`
-* **Generación Documental:** `fpdf`
+* **Seguridad:** bcrypt, hashlib
+* **Manipulación de Datos:** pandas
+* **Procesamiento de Imágenes:** Pillow (PIL)
+* **Generación Documental:** fpdf
 
 ---
 
-## 📋 Arquitectura de la Base de Datos
+## Arquitectura de la Base de Datos
 
 ```sql
 -- Estructura principal de inventario
@@ -94,7 +94,7 @@ CREATE TABLE ventas (
 
 ---
 
-## ⚡ Instalación y Puesta en Marcha
+## Instalación y Puesta en Marcha
 
 ### Prerrequisitos
 * Python 3.10 o superior instalado.
@@ -123,14 +123,14 @@ pip install -r requirements.txt
 ```bash
 streamlit run stock.py
 ```
-O simplemente ejecuta en Windows:
+O ejecuta en Windows:
 ```bat
 iniciar.bat
 ```
 
 ---
 
-## 👤 Autor
+## Autor
 
 **Raymon Rosario**  
 * Software Engineer | Backend Developer  
